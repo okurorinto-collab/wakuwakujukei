@@ -146,6 +146,14 @@ button.map-btn{font:inherit;font-size:11px;font-weight:600;cursor:pointer}
 .lunch-dl dd{color:var(--text)}
 .lunch-card .btn-row{margin-top:auto}
 
+.memo-acc{margin:10px 0 4px;background:var(--sub);border:1px solid var(--border);border-radius:10px}
+.memo-acc summary{padding:10px 12px}
+.memo-acc .acc-title{font-size:13px}
+.memo-acc .acc-body{padding:4px 12px 8px}
+.memo-lead{font-size:12px;color:var(--muted);line-height:1.7;margin:8px 0 6px}
+.memo-h{font-size:12px;font-weight:700;color:var(--text);margin:10px 0 2px}
+.memo-acc .g-tip-list li{font-size:12px;padding:7px 0}
+
 /* TRANSIT */
 .transit{display:flex;align-items:center;margin:6px 0}
 .transit-pill{display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:5px 12px;font-size:11px;color:var(--muted);margin:0 auto}
@@ -472,6 +480,27 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
       <div class="event-name">戴家巷崖壁歩道 ＆ 小波茶館（Xiaobo Tea House）</div>
       <div class="event-desc">「小波」と書かれたレトロな竹編み水筒が目印。木造の階段とアンティークな内装で、中国時代劇のセットに入り込んだような茶館。名物の重慶小麺と映えドリンクで朝ごはん。食後は崖にへばりつく木の遊歩道「戴家巷崖壁歩道」で、嘉陵江の絶景を見下ろす。</div>
       <div class="tip">朝イチは空いていて写真が撮り放題。戴家巷（洪崖洞のすぐ上の歩道エリア）にあるので、ホテルから散策スタートにちょうどいい。</div>
+      <details class="accordion memo-acc">
+        <summary><span class="acc-title">小波茶館メモ</span><span class="acc-meta">入り方・おすすめメニュー</span><svg class="acc-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="acc-body">
+          <p class="memo-lead">解放碑・洪崖洞のすぐそばなのに、地下に広がる別世界。霧が立ちこめる蓮の池、木造の回廊、レトロな提灯の古代庭園みたいな茶館。</p>
+          <div class="memo-h">🚪 入り方</div>
+          <ul class="g-tip-list">
+            <li><span class="ico">1</span><span>入口は麺屋「周小波重慶小面（Zhou Xiaobo Chongqing Noodles）」の中に隠れてる。</span></li>
+            <li><span class="ico">2</span><span>店内に入ったら、地下（谷底みたいなエリア）へ降りる階段を探す。</span></li>
+            <li><span class="ico">3</span><span>降りた先に、時代劇のセットみたいな古風な市場が広がってる。</span></li>
+          </ul>
+          <div class="btn-row" style="margin:4px 0 10px">
+            <button class="map-btn copy-cn" type="button" data-copy="周小波重庆小面" aria-label="「周小波重庆小面」をコピー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span lang="zh-CN">周小波重庆小面</span></button>
+          </div>
+          <div class="memo-h">🫖 おすすめメニュー</div>
+          <ul class="g-tip-list">
+            <li><span class="ico">茶</span><span><b>囲炉煮茶（Weilu Zhucha）</b>：炭火でじっくり淹れる伝統的なお茶体験。暑い時期は冷たい「囲炉氷茶」も。</span></li>
+            <li><span class="ico">蓮</span><span><b>蓮の花の看板ドリンク</b>：本物の蓮の花が飾られた、竹筒入りの冷たい特製ドリンク。</span></li>
+            <li><span class="ico">菓</span><span><b>竹籠スイーツ</b>：小さな竹籠に盛られた中国菓子や点心。写真映え間違いなし。</span></li>
+          </ul>
+        </div>
+      </details>
       <div class="event-divider"></div>
       <div class="btn-row">
         <a class="map-btn" href="https://maps.google.com/?q=Daijia+Lane+Cliff+Walkway+Chongqing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>マップ</a>
