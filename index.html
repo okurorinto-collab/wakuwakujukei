@@ -154,6 +154,13 @@ button.map-btn{font:inherit;font-size:11px;font-weight:600;cursor:pointer}
 .memo-h{font-size:12px;font-weight:700;color:var(--text);margin:10px 0 2px}
 .memo-acc .g-tip-list li{font-size:12px;padding:7px 0}
 
+.lunch-warn{font-size:11px;font-weight:600;color:var(--red-dark);background:var(--warn-bg);border-left:2px solid var(--red);padding:5px 8px;border-radius:0 6px 6px 0}
+.resv-table td{font-weight:500;font-size:12px;vertical-align:top}
+.resv-table td:first-child{font-weight:700}
+.rate-table.resv-table td:last-child{font-weight:700;color:var(--muted)}
+.rate-table.resv-table td.st-ok{color:#1a6b3c}
+.rate-table.resv-table td.st-do{color:var(--red)}
+
 /* TRANSIT */
 .transit{display:flex;align-items:center;margin:6px 0}
 .transit-pill{display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:5px 12px;font-size:11px;color:var(--muted);margin:0 auto}
@@ -301,7 +308,24 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
       <li><label><input type="checkbox" data-key="pay"><span><div class="c-k">決済</div><div class="c-v">Alipay（アリペイ）・WeChat Pay にクレジットカードを連携</div></span></label></li>
       <li><label><input type="checkbox" data-key="map"><span><div class="c-k">地図</div><div class="c-v">高徳地図（Amap）をインストール（裏路地ナビ用）。各スポットの中国語名ボタンでコピーして、検索欄に貼り付ければOK</div></span></label></li>
       <li><label><input type="checkbox" data-key="tour"><span><div class="c-k">手配</div><div class="c-v">11月中に Klook や Trip.com で「武隆カルスト1日ツアー」を予約</div></span></label></li>
+      <li><label><input type="checkbox" data-key="queue"><span><div class="c-k">整理券</div><div class="c-v">大衆点評（Dianping）か美団（Meituan）をインストール。人気店の整理券（排号）取りに使う</div></span></label></li>
     </ul>
+
+    <div class="g-sec-title"><span class="g-num">✓</span>予約まとめ</div>
+    <div class="table-wrap">
+    <table class="rate-table resv-table">
+      <tr><th>場所</th><th>どうする？</th><th>状態</th></tr>
+      <tr><td>フライト・ホテル</td><td>手配済み</td><td class="st-ok">済</td></tr>
+      <tr><td>武隆ツアー</td><td>Klookで手配済み（CVK844840）。入場券もセット</td><td class="st-ok">済</td></tr>
+      <tr><td>楊記隆府（ランチ候補）</td><td>大人気で2時間待ちの口コミも。当日朝に大衆点評・美団で整理券を取る</td><td class="st-do">要</td></tr>
+      <tr><td>張三的烤肉（12/12夜）</td><td>テラス席が人気。前日に大衆点評で予約・整理券ができるか確認</td><td class="st-do">要確認</td></tr>
+      <tr><td>小波茶館・熹玥盒子</td><td>予約なし。人気店なので少し並ぶ覚悟で</td><td>不要</td></tr>
+      <tr><td>12/13夜の火鍋</td><td>ツアーの遅れに備えて予約しない。空いてる店へ</td><td>不要</td></tr>
+      <tr><td>羅漢寺</td><td>予約の要否は未確認。当日に少額の入場料の可能性あり</td><td>不要?</td></tr>
+      <tr><td>魁星楼・白象居・山城巷・十八梯・洪崖洞・朝天門</td><td>街なか・広場なので予約なし。洪崖洞は入場無料</td><td>不要</td></tr>
+    </table>
+    </div>
+    <div class="rate-note">※ 中国の飲食店は「予約」よりアプリで「整理券（排号）」を取る形が多い。</div>
 
     <div class="g-sec-title"><span class="g-num">¥</span>外貨ざっくり計算</div>
     <div class="table-wrap">
@@ -550,7 +574,7 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
       <div class="event-top"><span class="event-time">11:45</span></div>
       <div class="event-name">羅漢寺（Luohan Temple）</div>
       <div class="event-desc">高層ビル群のど真ん中にひっそり浮かぶ古刹。ずらりと並ぶ羅漢像と、お線香の香りでひと息。</div>
-      <div class="tip">お寺の中では大声・フラッシュ撮影は控えめに。</div>
+      <div class="tip">予約は不要の見込み。入口で少額の入場料がかかるかも。お寺の中では大声・フラッシュ撮影は控えめに。</div>
       <div class="event-divider"></div>
       <div class="btn-row">
         <a class="map-btn" href="https://maps.google.com/?q=Luohan+Temple+Chongqing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>マップ</a>
@@ -597,6 +621,7 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
         <div class="lunch-tag">ハズレなしの名店</div>
         <div class="lunch-name">楊記隆府<span>江老府総店</span></div>
         <p class="lunch-desc">重慶の郷土料理「江湖菜」の超有名老舗。黒珍珠や必食榜の常連。</p>
+        <div class="lunch-warn">大人気。当日朝に大衆点評・美団で整理券を</div>
         <dl class="lunch-dl"><dt>推し</dt><dd>招牌水煮魚・民国覇王兔・香酥鶏。巨大ごま団子「光頭司令」も映え。</dd><dt>場所</dt><dd>解放碑エリア（白象居から徒歩10〜12分）</dd></dl>
         <div class="btn-row">
           <a class="map-btn" href="https://maps.google.com/?q=Yangji+Longfu+Jiefangbei+Chongqing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>マップ</a>
@@ -635,6 +660,7 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
       <div class="event-top"><span class="event-time">14:30〜15:15</span><span class="event-tag tag-food">カフェ</span></div>
       <div class="event-name">熹玥盒子（Xi Yue He Zi）でカフェ休憩</div>
       <div class="event-desc">ドライアイスの煙や蓮の花の演出で、水の上を中国伝統菓子（中式点心）が流れてくるような幻想的な箱庭カフェ。</div>
+      <div class="tip">予約なし。人気店なので少し待つかも。</div>
       <div class="event-divider"></div>
       <div class="btn-row">
         <a class="map-btn" href="https://maps.google.com/?q=Xi+Yue+He+Zi+Yuzhong+Chongqing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>マップ</a>
@@ -698,7 +724,7 @@ footer{text-align:center;padding:24px 16px;font-size:11px;color:var(--light)}
     <div class="event-top"><span class="event-time">17:45頃</span><span class="event-tag tag-night">夜景</span></div>
     <div class="event-name">夕食：張三的烤肉・听民謡看夜景（Zhang San De Kao Rou）</div>
     <div class="event-desc">対岸の高層ビル群と千厮門大橋のライトアップを真正面に眺めながら、炭火焼き肉と民謡ライブが楽しめる屋外BBQ。南岸区・南濱路の川沿い。</div>
-    <div class="tip">川沿いのテラス席が超人気。17:30〜18:00頃の早めの時間が狙い目。</div>
+    <div class="tip">川沿いのテラス席が超人気。前日に大衆点評で予約・整理券ができるか確認しておく。17:30〜18:00頃の早めの時間が狙い目。</div>
     <div class="event-divider"></div>
   <div class="btn-row">
     <a class="map-btn" href="https://maps.google.com/?q=Nanbin+Road+Chongqing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>マップ</a>
